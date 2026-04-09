@@ -1,4 +1,4 @@
-# Plant Health Monitoring Project
+# Smart Crop Monitoring & Disease Detection System
 
 ## 🏡 About The Project
 
